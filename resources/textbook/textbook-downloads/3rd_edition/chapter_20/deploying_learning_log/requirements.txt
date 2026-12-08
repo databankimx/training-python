@@ -4,4 +4,4 @@ Django==4.1b1
 django-bootstrap5==21.3
 platformshconfig==2.4.0
 soupsieve==4.0
-sqlparse==0.4.2
+sqlparse==0.6.0
